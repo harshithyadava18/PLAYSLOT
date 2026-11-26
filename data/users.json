@@ -1,0 +1,47 @@
+[
+  {
+    "id": "usr_customer_demo",
+    "name": "Alex Mercer",
+    "email": "alex@example.com",
+    "phone": "+91 98765 43210",
+    "role": "customer",
+    "passwordHash": "ef92b778bafe771e89245b89ecbc08a44a4e166c06659911881f383d4473e94f",
+    "createdAt": "2026-11-23T18:18:50.233Z"
+  },
+  {
+    "id": "usr_admin_demo",
+    "name": "Admin Manager",
+    "email": "admin@playslot.com",
+    "phone": "+91 98765 00000",
+    "role": "admin",
+    "passwordHash": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+    "createdAt": "2026-11-23T18:18:50.235Z"
+  },
+  {
+    "id": "usr_1795458275732_vrp0g",
+    "name": "Yaswanth Ram",
+    "email": "hi@gmail.com",
+    "phone": "9000789205",
+    "role": "customer",
+    "passwordHash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+    "createdAt": "2026-11-23T18:24:35.732Z"
+  },
+  {
+    "id": "usr_1795698285205_f2olw",
+    "name": "New Test Player",
+    "email": "testplayer_1795698285199@example.com",
+    "phone": "9876543210",
+    "role": "customer",
+    "passwordHash": "ef92b778bafe771e89245b89ecbc08a44a4e166c06659911881f383d4473e94f",
+    "createdAt": "2026-11-26T13:04:45.205Z"
+  },
+  {
+    "id": "usr_1795698716044_xrj8e",
+    "name": "Yaswanth Ram",
+    "email": "hiii@gmail.com",
+    "phone": "9000789205",
+    "role": "customer",
+    "passwordHash": "abfd6370ab14876f49aea9b84825481930609c3f51db462fcf8979ff93018ac5",
+    "createdAt": "2026-11-26T13:11:56.044Z"
+  }
+]
